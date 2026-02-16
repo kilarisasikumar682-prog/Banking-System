@@ -1,0 +1,431 @@
+= 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 4
+
+🔒 --- SECURE ADMIN LOGIN ---
+Enter Admin Key (hint: admin): admin
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 1
+
+--- 👥 REGISTERED USERS ---
+Acc Number      | Name                 | Type       | Balance      | Status     | Phone Number
+-----------------------------------------------------------------------------------------------
+1704 9928 4063  | RAMAKRISHNA          | Savings    | $20604.00    | ✅ Active   | 2341567890
+7593 8714 3312  | SATHYAKUMAR          | Savings    | $19482.00    | ✅ Active   | 8769034521
+9645 9544 6670  | PRAKASHRAJ           | Savings    | $0.00        | ✅ Active   | 8876534210
+2712 4903 7097  | RAKESH               | Savings    | $2000.00     | ✅ Active   | 8790654321
+6057 4732 8557  | SAMARASIMHAREDDY     | Savings    | $4000.00     | ✅ Active   | 6789054321
+-----------------------------------------------------------------------------------------------
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 3
+
+--- 💰 FINANCIAL HEALTH REPORT ---
+Total Liquidity (Current Balances): $46,086.00
+Total Active Accounts:    5
+   - Savings Accounts:    5
+   - Checking Accounts:   0
+
+--- 📜 TRANSACTION HISTORY ANALYSIS ---
+Total Money Deposited:  $47,500.00
+Total Money Withdrawn:  $2,200.00
+Total Transfer Volume:  $1,500.00
+----------------------------------
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 2
+
+--- 📝 SEARCH LOGS ---
+Enter Account Number or Name: 1704 9928 4063
+
+Results for '1704 9928 4063':
+[2026-02-13 10:02:42] ACCOUNT CREATED: 170499284063 for RAMAKRISHNA
+[2026-02-13 10:07:00] DEPOSIT: $20000.00 to Acc 170499284063 (RAMAKRISHNA)
+[2026-02-13 10:07:19] WITHDRAW: $100.00 from Acc 170499284063
+[2026-02-13 10:08:06] WITHDRAW: $500.00 from Acc 170499284063
+[2026-02-13 10:08:06] P2P TRANSFER: $500.0 from 170499284063 to 759387143312
+[2026-02-13 10:10:10] DEPOSIT: $800.00 to Acc 170499284063 (RAMAKRISHNA)
+[2026-02-13 10:10:10] P2P TRANSFER: $800.0 from 759387143312 to 170499284063
+[2026-02-13 10:21:50] WITHDRAW: $200.00 from Acc 170499284063
+[2026-02-13 10:21:50] P2P TRANSFER: $200.0 from 170499284063(RAMAKRISHNA) to 964595446670
+[2026-02-13 13:37:53] INTEREST: Added $404.00 to Acc 170499284063
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 4
+
+--- ❄️ FREEZE/UNFREEZE ACCOUNT ---
+Enter Account Number: 1704 9928 4063
+✅ Account 170499284063 is now FROZEN.
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 1
+
+--- 👥 REGISTERED USERS ---
+Acc Number      | Name                 | Type       | Balance      | Status     | Phone Number
+-----------------------------------------------------------------------------------------------
+1704 9928 4063  | RAMAKRISHNA          | Savings    | $20604.00    | ❄️ FROZEN  | 2341567890
+7593 8714 3312  | SATHYAKUMAR          | Savings    | $19482.00    | ✅ Active   | 8769034521
+9645 9544 6670  | PRAKASHRAJ           | Savings    | $0.00        | ✅ Active   | 8876534210
+2712 4903 7097  | RAKESH               | Savings    | $2000.00     | ✅ Active   | 8790654321
+6057 4732 8557  | SAMARASIMHAREDDY     | Savings    | $4000.00     | ✅ Active   | 6789054321
+-----------------------------------------------------------------------------------------------
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 4
+
+--- ❄️ FREEZE/UNFREEZE ACCOUNT ---
+Enter Account Number: 1704 9928 4063
+✅ Account 170499284063 is now ACTIVE.
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 5
+
+--- 📈 APPLY INTEREST (Savings Accounts) ---
+Apply 5% interest to all Savings Accounts? (Y/N): N
+❌ Cancelled.
+
+========================================
+       🛠️  ADMINISTRATION PANEL       
+========================================
+1. 👥 View All Accounts
+2. 📝 Search Logs
+3. 💰 System Financial Report
+4. ❄️  Freeze/Unfreeze Account
+5. 📈 Apply Interest (Savings Only) [NEW]
+6. 🧹 FACTORY RESET
+7. 🔙 Return to Main Menu
+Select Action: 7
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 1
+
+--- 🆕 OPEN NEW ACCOUNT ---
+ACC Holder Name: DURGA DEVI
+Phone (10 digits): 9876054312
+PIN (4 digits): 6767
+1. Savings Account | 2. Checking Account
+Select Account Type: 1
+
+Generatng Secure Keys... ✅ Done!
+🎉 Account Created! Number: 4598 9803 2341
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 2
+
+Enter Account Number: 4598 9803 2341
+
+Verifying Account... ✅ Done!
+Enter PIN: 6767
+
+👋 Welcome, DURGA DEVI!
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 1
+   Amount: 3000
+
+Processing Deposit... ✅ Done!
+   ✅ Deposit Successful.
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 2
+   Amount: 5678
+❌ Insufficient funds.
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 2
+   Amount: 100
+
+Dispensing Cash... ✅ Done!
+   ✅ Withdrawal Successful.
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 4
+
+Fetching records... ✅ Done!
+
+--- 📜 TRANSACTION HISTORY FOR 459898032341 ---
+   [2026-02-16 08:45:27] ACCOUNT CREATED: 459898032341 for DURGA DEVI
+   [2026-02-16 08:46:04] DEPOSIT: $3000.00 to Acc 459898032341 (DURGA DEVI)
+   [2026-02-16 08:46:21] WITHDRAW: $100.00 from Acc 459898032341
+--------------------------------------------------
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 3
+   Recipient Phone: 8876534210
+
+   🔎 Verified Receiver: PRAKASHRAJ
+   🏦 Account Number: XXXXXXXXXXX6670
+   Is this correct? (Y/N): Y
+   💰 Amount to Transfer: $500
+
+Initiating Secure Transfer...
+[                    ]████████████████████]
+   ✅ SUCCESS! Sent $500.00 to PRAKASHRAJ
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 5
+   Balance: $2400.00
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 6
+
+   📊 Your CIBIL Score: 330
+   ⚠️ Poor. Avoid bouncing transactions to raise your score.
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 7
+
+   ⚠️  WARNING: This will permanently delete your account!
+   Type 'CLOSE' to confirm: No
+   ❌ Cancelled.
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 8
+   👋 Logged out.
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 3
+
+--- 🔐 RESET PIN ---
+Enter Account Number: 459898032341
+⚠️  Security Check Required
+Enter Account Holder Name: RAKESH 
+Enter Registered Phone:  8790654321
+❌ Verification Failed.
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 6057 4732 8557
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 3
+
+--- 🔐 RESET PIN ---
+Enter Account Number: 6057 4732 8557
+⚠️  Security Check Required
+Enter Account Holder Name: SAMARASIMHAREDDY
+Enter Registered Phone: 6789054321
+✅ Verified! Enter New PIN (4 digits): 6565
+✅ PIN successfully changed! You can now login.
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 2
+
+Enter Account Number: 6057 4732 8557
+
+Verifying Account... ✅ Done!
+Enter PIN: 6767
+❌ Incorrect PIN.
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 2
+
+Enter Account Number: 6057 4732 8557
+
+Verifying Account... ✅ Done!
+Enter PIN: 6565
+
+👋 Welcome, SAMARASIMHAREDDY!
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 4
+
+Fetching records... ✅ Done!
+
+--- 📜 TRANSACTION HISTORY FOR 605747328557 ---
+   [2026-02-13 15:14:05] ACCOUNT CREATED: 605747328557 for SAMARASIMHAREDDY
+   [2026-02-13 15:19:49] DEPOSIT: $4000.00 to Acc 605747328557 (SAMARASIMHAREDDY)
+   [2026-02-16 08:57:45] SECURITY: PIN reset for Acc 605747328557
+--------------------------------------------------
+
+   1. 💰 Deposit
+   2. 💸 Withdraw
+   3. 📲 Transfer
+   4. 📜 View Transactions
+   5. 🏦 Check Balance
+   6. 📊 Check CIBIL Score (NEW)
+   7. 🗑️ Close Account
+   8. 🔙 Logout
+   Select: 8
+   👋 Logged out.
+
+=== 🏦 PYTHON PERSISTENT BANK ===
+1. Create Account
+2. Login
+3. Forgot PIN
+4. Admin Dashboard
+5. Exit
+Choice: 5
+Goodbye!
